@@ -1,0 +1,8 @@
+# Xcode / XcodeGen
+*.xcodeproj/
+build/
+DerivedData/
+xcuserdata/
+Payload/
+*.ipa
+.DS_Store
